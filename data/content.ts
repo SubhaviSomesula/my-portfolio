@@ -73,7 +73,7 @@ export const about: About = {
     "I am a recent Economics and Computer Information Systems graduate, focused on the intersection of artificial intelligence, cybersecurity, and quantitative analysis. I enjoy solving problems where economic thinking and technical execution come together to drive smarter decisions and real world impact.",
   ],
   currentlyExploring:
-    "Currently exploring: how AI and cybersecurity intersect in real-world risk management, and where quantitative thinking can shape the next wave of consumer tech.",
+    "Currently exploring: How AI and data-driven thinking are reshaping fashion tech, and where it fits into the next generation of consumer products.",
 };
 
 export const experience: Experience[] = [
